@@ -17,16 +17,16 @@ The SDG-Indexer is configured via a configuration file that contains a JSON obje
 
 The following options can be configured:
 
-`DB_HOST` - The hostname of the dgraph database.
-`BATCH_SIZE` - Number of records that are processed in a single batch. Default is `100`.
-`BATCH_INTERVAL` - Interval in seconds to wait between two batches. Default is `180` (3 Minutes). 
-`LOG_LEVEL` - Log level for the indexer. Default is `DEBUG`. Set the log level to `INFO` or `WARNING` for production.
-`MQ_HOST` - Hostname of the AQMP message queue. Default is `mq`. 
-`MQ_EXCHANGE` - Name of the message queue exchange. Default is `zhaw-km`.
-`MQ_QUEUE` - Name of the indexer's message queue. Default is `indexerqueue`. 
-`MQ_BINDKEYS` - Keys to bind the indexer's queue to the exchange. This is of type list. Default is `["indexer.*", "importer.object"]`. Keep at default for production.
-`MQ_HEARTBEAT` - Seconds between two heartbeat messages to the message queue. Default is `500` seconds. This must not exceed 50 Minutes. 
-`MQ_TIMEOUT` - Seconds to wait for the message queue to recover from blocked state. Default is `300` seconds. This must not exceed 50 Minutes.
+- `DB_HOST` - The hostname of the dgraph database.
+- `BATCH_SIZE` - Number of records that are processed in a single batch. Default is `100`.
+- `BATCH_INTERVAL` - Interval in seconds to wait between two batches. Default is `180` (3 Minutes). 
+- `LOG_LEVEL` - Log level for the indexer. Default is `DEBUG`. Set the log level to `INFO` or `WARNING` for production.
+- `MQ_HOST` - Hostname of the AQMP message queue. Default is `mq`. 
+- `MQ_EXCHANGE` - Name of the message queue exchange. Default is `zhaw-km`.
+- `MQ_QUEUE` - Name of the indexer's message queue. Default is `indexerqueue`. 
+- `MQ_BINDKEYS` - Keys to bind the indexer's queue to the exchange. This is of type list. Default is `["indexer.*", "importer.object"]`. Keep at default for production.
+- `MQ_HEARTBEAT` - Seconds between two heartbeat messages to the message queue. Default is `500` seconds. This must not exceed 50 Minutes. 
+- `MQ_TIMEOUT` - Seconds to wait for the message queue to recover from blocked state. Default is `300` seconds. This must not exceed 50 Minutes.
 
 The capitalisation of the configuration options is ignored.
 
